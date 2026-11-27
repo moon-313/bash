@@ -1,0 +1,10 @@
+# User specific environment
+if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
+    PATH="$HOME/.local/bin:$HOME/bin:$PATH"
+fi
+export PATH
+
+# Default editor
+export EDITOR=nvim
+export VISUAL=nvim
+export SUDO_EDITOR=nvim
